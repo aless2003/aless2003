@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #b07219; 
-  width: 64.319%;
+  width: 64.351%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 25.671%;
+  width: 25.646%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 3.716%;
+  width: 3.713%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 2.687%;
+  width: 2.684%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 1.144%;
+  width: 1.143%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.717%;
+  width: 0.716%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
   width: 0.463%;
@@ -170,7 +170,7 @@ div.ellipsis {
   width: 0.143%;
 " class="progress-item"></span><span style="
   background-color: #ffcc33; 
-  width: 0.080%;
+  width: 0.082%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
   width: 0.042%;
@@ -221,7 +221,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">64.32%</span>
+  <span class="percent">64.35%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -237,7 +237,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">25.67%</span>
+  <span class="percent">25.65%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -253,7 +253,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">3.72%</span>
+  <span class="percent">3.71%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -269,7 +269,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">2.69%</span>
+  <span class="percent">2.68%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
